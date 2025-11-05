@@ -1,0 +1,809 @@
+:root {
+    --blue: #BDCBC0;
+    --lightBlue: #C7D5CA;
+    --black: #000000;
+    --white: #fff;
+    --whiteShade: #F2F2F2;
+    --green: #025113;
+    --gray: #757575;
+}
+
+@font-face {
+    font-family: balginRegular;
+    src: url(Fontspring-DEMO-balgindisplay-regular.otf);
+}
+
+@font-face {
+    font-family: balginLight;
+    src: url(Fontspring-DEMO-balgin-lightexpanded.otf);
+}
+
+@font-face {
+    font-family: balginSemiBold;
+    src: url(Fontspring-DEMO-balgindisplay-semibold.otf);
+}
+
+@font-face {
+    font-family: balginItalic;
+    src: url(Fontspring-DEMO-balgin-lightitalic.otf);
+}
+
+@font-face {
+    font-family: rubikOne;
+    src: url(RubikOne-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background: var(--blue);
+    color: #000;
+    overflow-x: hidden;
+    font-family: balginRegular;
+    font-size: 62.5%;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+}
+
+/* Home */
+.home-page, .offer-page, .services-page, .contact-page {
+    padding: 0 10%;
+}
+
+.home-page .home, .offer, .services, .contact {
+    padding: 3rem 0;
+}
+
+.home-page nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--white);
+}
+
+.home-page nav .nav-logo {
+    text-transform: capitalize;
+    font-size: 2.2rem;
+}
+
+.home-page nav .home-link {
+    display: none;
+}
+
+.home-page nav .menus {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.home-page nav .menus li img {
+    width: 42px;
+}
+
+.home-page nav .menus li i {
+    font-size: 25px;
+    color: var(--white);
+    padding: 5px 8px;
+    border-radius: 5px;
+    background: var(--green);
+}
+
+.home-page nav .menus .bookNow {
+    display: none;
+}
+
+.home-page .home {
+    position: relative;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15rem;
+}
+
+.home-page .home .home-heading h1 {
+    text-transform: uppercase;
+    font-family: rubikOne;
+    font-size: 7rem;
+    font-weight: 400;
+    color: var(--lightBlue);
+}
+
+.home-page .home .home-middle .home-image {
+    position: absolute;
+    top: 13rem;
+    right: 0;
+}
+
+.home-page .home .home-middle .home-image img {
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.home-page .home .home-middle .home-image .teeth-care {
+    width: 28%;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 25rem;
+    right: 0rem;
+}
+
+.home-page .home .home-middle .home-info {
+    font-family: balginItalic;
+    font-size: 3.5rem;
+    font-weight: 400;
+    position: absolute;
+    margin-top: 6rem;
+}
+
+.home-page .home .home-middle .home-info span {
+    color: var(--white);
+    font-family: balginSemiBold;
+    line-height: 4.25rem;
+}
+
+.home-page .home .home-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.home-page .home .home-details .home-buttons {
+    position: relative;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-page .home .home-details .home-buttons .home-button {
+    font-size: 2rem;
+    padding: 1.7rem 2.8rem;
+    background: var(--white);
+    border-radius: 30px;
+    text-align: center;
+}
+
+.home-page .home .home-details .home-buttons .two-teeth {
+    position: absolute;
+    right: 0;
+    top: -3rem;
+}
+
+.home-page .home .home-details .home-para {
+    font-size: 1.5rem;
+    font-family: balginLight;
+    line-height: 1.95rem;
+}
+
+/* Offer */
+.offer-page, .services-page {
+    background: #fff;
+}
+
+.offer-page .offer {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.offer-page .offer .heading .offer-heading {
+    font-family: balginRegular;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    color: #000;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.offer-page .offer .heading .offer-heading span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+}
+
+.offer-page .offer .heading .offer-heading .dream img {
+    width: 10rem;
+    height: 4rem;
+}
+
+.offer-page .offer .heading .offer-heading .smile img,
+.offer-page .offer .heading .offer-heading .precision img {
+    height: 4rem;
+    object-fit: cover;
+}
+
+.offer-page .offer .heading .offer-button {
+    font-size: 1.35rem;
+    color: #fff;
+    background: #0c5c27;
+    border-radius: 30px;
+    text-align: center;
+    padding: 1.5rem 2.5rem;
+    letter-spacing: 1px;
+    width: 100%;
+}
+
+.offer-page .offer .offer-infos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.offer-page .offer .offer-infos .offer-info1,
+.offer-page .offer .offer-infos .offer-info2,
+.offer-page .offer .offer-infos .offer-info3,
+.offer-page .offer .offer-infos .offer-info4 {
+    font-family: balginRegular;
+    padding: 3rem 5rem;
+    width: 32rem;
+    height: 20rem;
+    border-radius: 20px;
+}
+
+.offer-page .offer .offer-infos .offer-info1 .offer-info-title,
+.offer-page .offer .offer-infos .offer-info2 .offer-info-title,
+.offer-page .offer .offer-infos .offer-info3 .offer-info-title,
+.offer-page .offer .offer-infos .offer-info4 .offer-info-title {
+    font-size: 2.5rem;
+}
+
+.offer-page .offer .offer-infos .offer-info1 .offer-info-title .right-arrow {
+    font-weight: 100;
+}
+
+.offer-page .offer-infos .offer-info1 .offer-info-title,
+.offer-page .offer-infos .offer-info2 .offer-info-title,
+.offer-page .offer-infos .offer-info3 .offer-info-title,
+.offer-page .offer-infos .offer-info4 .offer-info-title {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.offer-page .offer-infos .offer-info2,
+.offer-page .offer-infos .offer-info3,
+.offer-page .offer-infos .offer-info4 {
+    border: 1px solid var(--green);
+}
+
+/* Services */
+.services-page .services .heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.services-page .services .heading .services-heading {
+    font-size: 3.5rem;
+    font-family: balginRegular;
+}
+
+.services-page .services .heading .services-arrow {
+    display: flex;
+    flex-direction: column;
+    gap: 4.5rem;
+}
+
+.services-page .services .heading .services-arrow .services-leftArrow i,
+.services-page .services .heading .services-arrow .services-rightArrow i {
+    font-size: 2.5rem;
+    font-weight: 300;
+    padding: 1rem;
+    border: 1px solid var(--green);
+    border-radius: 10px;
+}
+
+.services-page .services .services-cards {
+    position: relative;
+}
+
+.services-page .services .services-cards .cards {
+    padding: 10rem 0 3rem 0;
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(2, 50%);
+    text-align: center;
+}
+
+.services-page .services .services-cards .cards li {
+    font-family: balginRegular;
+    padding: 3rem 0;
+    height: 20rem;
+}
+
+.services-page .services .services-cards .cards .services-title1,
+.services-page .services .services-cards .cards .services-title2,
+.services-page .services .services-cards .cards .services-title3,
+.services-page .services .services-cards .cards .services-title4,
+.services-page .services .services-cards .cards .services-title6 {
+    font-size: 1.65rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-page .services .services-cards .cards .services-title2,
+.services-page .services .services-cards .cards .services-title4,
+.services-page .services .services-cards .cards .services-title6 {
+    border: 1px solid var(--green);
+}
+
+.services-page .services .services-cards .cards .services-title5 {
+    padding: 0;
+    align-items: normal;
+    position: relative;
+}
+
+.services-page .services .services-cards .cards .services-title5 img,
+.services-page .services .bright img {
+    width: 100%;
+    height: 100%;
+    background-size: contain;
+    background-position: center;
+}
+
+.services-page .services .services-cards .cards .services-title5 .play-button {
+    width: 35%;
+    height: 35%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.services-page .services .services-cards .cards .services-title3 {
+    position: relative;
+    top: 0;
+}
+
+.services-page .services .services-cards .cards .services-title3 .bright-teeth {
+    width: 110px;
+    position: absolute;
+    top: -5rem;
+    right: -3rem;
+}
+
+/* Contact */
+.contact-page {
+    background: var(--green);
+}
+
+.contact-page .contact .contact-heading {
+    text-align: end;
+    color: var(--white);
+}
+
+.contact-page .contact .contact-heading {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    line-height: 4rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.contact-page .contact .contact-heading .heading {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.contact-page .contact .contact-heading .star-profile {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    vertical-align: middle;
+    gap: 1.5rem;
+}
+
+.contact-page .contact .contact-heading .star-profile .star-rating,
+.contact-page .contact .contact-heading .star-profile .profile {
+    font-size: 2.5rem;
+    color: var(--white);
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-end;
+    vertical-align: middle;
+    text-align: center;
+    gap: 0.5rem;
+}
+
+.contact-page .contact .contact-heading .star-profile .profile {
+    width: 12rem;
+}
+
+.contact-page .contact .contact-heading .star-profile .profile img {
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-page .contact .contact-heading .star-profile .star-rating .star i {
+    color: #ffff00;
+    font-size: 1.4rem;
+}
+
+.contact-page .contact .contact-heading .heading1 {
+    display: inline-flex;
+    vertical-align: middle;
+}
+
+.contact-page .contact .contact-heading .contact-para {
+    font-size: 1.15rem;
+    line-height: 2.5rem;
+    font-family: balginLight;
+}
+
+.contact-page .contact .contact-content {
+    padding: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-page .contact .contact-content .contact-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-page .contact .contact-content .contact-buttons .button {
+    font-size: 2.25rem;
+    color: var(--white);
+    text-decoration: none;
+    text-transform: capitalize;
+    border: 1px solid var(--white);
+    border-radius: 80px;
+    padding: 1rem 5rem;
+    text-align: center;
+}
+
+.contact-page .contact .contact-content .contact-title h2 {
+    font-size: 8.5rem;
+    font-family: balginRegular;
+    text-align: center;
+    -webkit-text-stroke: 1px var(--white);
+    color: transparent;
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+/* Breakpoint Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .home-page .home .home-heading h1 {
+        font-size: 14.5rem;
+    }
+
+    .home-page .home .home-middle .home-image {
+        width: 82%;
+        right: 0;
+    }
+
+    .home-page .home .home-middle .home-image .teeth-care {
+        top: 40rem;
+        width: 15rem;
+    }
+
+    .home-page .home .home-middle .home-info {
+        font-size: 7.5rem;
+        margin-top: 0;
+    }
+
+    .home-page .home .home-details {
+        margin-top: 2rem;
+    }
+
+    .home-page .home .home-details .home-buttons .home-button {
+        font-size: 2.5rem;
+    }
+
+    .home-page .home .home-details .home-para {
+        font-size: 2rem;
+        line-height: 2.95rem;
+    }
+
+    /* Offer */
+    .offer-page .offer .heading .offer-heading {
+        font-size: 5.5rem;
+        font-weight: 300;
+        text-align: center;
+    }
+
+    .offer-page .offer .heading .offer-heading .dream img {
+        width: 19rem;
+        height: 7rem;
+    }
+
+    .offer-page .offer .heading .offer-heading .smile img, .offer-page .offer .heading .offer-heading .precision img {
+        height: 8rem;
+    }
+
+    .offer-page .offer .heading .offer-button {
+        width: max-content;
+        padding: 2.5rem 6.5rem;
+        font-size: 1.65rem;
+        margin-left: 1rem;
+    }
+
+    .offer-page .offer .offer-infos .offer-info1,
+    .offer-page .offer .offer-infos .offer-info2,
+    .offer-page .offer .offer-infos .offer-info3,
+    .offer-page .offer .offer-infos .offer-info4 {
+        font-family: balginRegular;
+        padding: 4rem;
+        width: 30rem;
+        height: 25rem;
+        border-radius: 20px;
+    }
+
+    .offer-page .offer-infos .offer-info2,
+    .offer-page .offer-infos .offer-info3,
+    .offer-page .offer-infos .offer-info4 {
+        border: 1px solid var(--green);
+    }
+
+    /* Services */
+    .services-page .services .heading .services-heading {
+        font-size: 5rem;
+    }
+
+    .services-page .services .heading .services-arrow {
+        flex-direction: row;
+    }
+
+    .services-page .services .heading .services-arrow .services-leftArrow i,
+    .services-page .services .heading .services-arrow .services-rightArrow i {
+        font-size: 3.5rem;
+    }
+
+    /* Contact */
+    .contact-page .contact .contact-heading {
+        font-size: 5rem;
+        line-height: 8rem;
+    }
+
+    .contact-page .contact .contact-heading .star-profile .star-rating {
+        font-size: 5rem;
+    }
+
+    .contact-page .contact .contact-heading .star-profile .profile {
+        width: 18rem;
+    }
+
+    .contact-page .contact .contact-heading .star-profile .star-rating .star i {
+        font-size: 2rem;
+    }
+
+    .contact-page .contact .contact-heading .contact-para {
+        font-size: 3.5rem;
+        line-height: 5rem;
+    }
+
+    .contact-page .contact .contact-content .contact-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .contact-page .contact .contact-content .contact-buttons .button {
+        font-size: 2.5rem;
+        padding: 3rem 7rem;
+    }
+
+    .contact-page .contact .contact-content .contact-title h2 {
+        font-size: 13rem;
+    }
+}
+
+/* Breakpoint Desktop */
+@media (min-width: 1024px) {
+    .home-page nav .home-link, .home-page nav .menus .bookNow {
+        display: block;
+    }
+
+    .home-page nav .menus li i {
+        display: none;
+    }
+
+    .home-page nav .home-link {
+        list-style-type: none;
+        font-size: 1.25rem;
+        text-transform: capitalize;
+        font-weight: 300;
+        font-family: balginLight;
+        display: flex;
+        gap: 0px;
+    }
+
+    .home-page nav .home-link li {
+        background: var(--white);
+        padding: 15px 13px;
+        border-radius: 30px;
+    }
+
+    .home-page nav .menus .bookNow {
+        background: var(--green);
+        padding: 15px 20px;
+        border-radius: 30px;
+        font-size: 1.25rem;
+        text-transform: capitalize;
+        color: var(--white);
+    }
+
+    .home-page .home {
+        gap: 2rem;
+    }
+
+    .home-page .home .home-heading h1 {
+        font-size: 18.5rem;
+        line-height: 20rem;
+    }
+
+    .home-page .home .home-middle .home-image {
+        top: 6rem;
+        right: -13rem;
+    }
+
+    .home-page .home .home-middle .home-image img {
+        width: 80%;
+    }
+
+    .home-page .home .home-middle .home-image .teeth-care {
+        width: 18rem;
+        top: 37rem;
+        right: 13rem;
+    }
+
+    .home-page .home .home-middle .home-info {
+        position: absolute;
+        top: 31.5rem;
+        left: 1rem;
+        font-size: 5.9rem;
+        margin: 0;
+    }
+
+    .home-page .home .home-details {
+        flex-direction: row;
+        gap: 7rem;
+    }
+
+    .home-page .home .home-details .home-buttons {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .home-page .home .home-details .home-buttons .home-button {
+        width: max-content;
+        font-size: 1.45rem;
+    }
+
+    .home-page .home .home-details .home-buttons .two-teeth {
+        width: 15%;
+        left: 41%;
+        top: -73%;
+    }
+
+    .home-page .home .home-details .home-buttons .two-teeth img {
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .home-page .home .home-details .home-para {
+        font-size: 1.35rem;
+    }
+
+    /* Offer */
+    .offer-page .offer .heading .offer-heading {
+        font-size: 8rem;
+        font-weight: 300;
+        text-align: center;
+    }
+
+    .offer-page .offer .heading .offer-heading .dream img {
+        width: 19rem;
+        height: 7rem;
+    }
+
+    .offer-page .offer .heading .offer-heading .smile img, .offer-page .offer .heading .offer-heading .precision img {
+        height: 8rem;
+    }
+
+    .offer-page .offer .heading .offer-button {
+        width: max-content;
+        padding: 2.5rem 6.5rem;
+        font-size: 2.35rem;
+        margin-left: 1rem;
+    }
+
+    .offer-page .offer .offer-infos .offer-info1,
+    .offer-page .offer .offer-infos .offer-info2,
+    .offer-page .offer .offer-infos .offer-info3,
+    .offer-page .offer .offer-infos .offer-info4 {
+        width: 24rem;
+        height: 24rem;
+    }
+
+    /* Services */
+    .services-page .services .heading .services-heading {
+        font-size: 9rem;
+    }
+
+    .services-page .services .heading .services-arrow {
+        flex-direction: row;
+    }
+
+    .services-page .services .heading .services-arrow .services-leftArrow i,
+    .services-page .services .heading .services-arrow .services-rightArrow i {
+        padding: 1.5rem;
+        font-size: 4.5rem;
+    }
+
+    .services-page .services .services-cards .cards li {
+    font-family: balginRegular;
+    padding: 1rem 0;
+    height: 18rem;
+}
+
+    .services-page .services .services-cards .cards {
+        padding: 7rem 0;
+        list-style-type: none;
+        display: grid;
+        grid-template-columns: repeat(3, 33%);
+        text-align: center;
+    }
+
+    /* Contact */
+    .contact-page .contact .contact-heading {
+        font-size: 4rem;
+        line-height: 7rem;
+    }
+
+    .contact-page .contact .contact-heading .star-profile .star-rating {
+        font-size: 4rem;
+    }
+
+    .contact-page .contact .contact-heading .star-profile .profile {
+        width: 17rem;
+    }
+
+    .contact-page .contact .contact-heading .star-profile .star-rating .star i {
+        font-size: 2rem;
+    }
+
+    .contact-page .contact .contact-heading .contact-para {
+        font-size: 3rem;
+        line-height: 4rem;
+    }
+
+    .contact-page .contact .contact-content .contact-buttons {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .contact-page .contact .contact-content .contact-buttons .button {
+        font-size: 2rem;
+        padding: 4rem 12rem;
+    }
+
+    .contact-page .contact .contact-content .contact-title h2 {
+        font-size: 10rem;
+    }
+}

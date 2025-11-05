@@ -1,0 +1,126 @@
+home bg-color: #BDCBC0;
+light color: #C7D5CA;
+black color: #000000;
+white color: #fff;
+green color: #025113;
+gray color: #757575;
+
+Remix icon
+left arrow: <i class="ri-arrow-left-up-long-line"></i>;
+right arrow: <i class="ri-arrow-right-up-long-line"></i>;
+straight right arrow: <i class="ri-arrow-right-long-line"></i>;
+plus: <i class="ri-add-line"></i>;
+phone: <i class="ri-phone-fill"></i>;
+quotes: <i class="ri-double-quotes-l"></i>;
+facebook: <i class="ri-facebook-fill"></i>;
+pinterest: <i class="ri-pinterest-fill"></i>;
+twitter: <i class="ri-twitter-fill"></i>;
+behnace: <i class="ri-behance-fill"></i>;
+copyright: <i class="ri-copyright-line"></i>;
+
+Context
+Home:
+.home-heading
+Dental Harbor Bliss
+
+.home-info
+Graceful Glow Dental
+
+.home-buttons
+Free Appoimment - .home-button1
+Membership Discount - .home-button2
+
+.home-para
+Gentle Dental Care is not merely a dental service; it's a haven of tranquility where your oral health journey is guided with utmost care and expertise
+
+Offer:
+.offer-heading
+Nurturing Your Dream Smile with Precision and Care 
+.offer-button
+Book Your Appoinment Online
+
+.offer-info
+.offer-info-title
+Exclusive Offers
+
+.offer-info-title span
+Ask our Experts
+
+.offer-info-key
+Virtual Connect Anywhere
+Top-Rated For Dentists
+30+Optimal Dental Clinics
+
+Services:
+.services-heading
+Our Exceptional Services
+
+.services-title
+Dental Hygiene
+
+.services-title
+Orthodantic Treatment
+
+.services-title
+Straighten Smiles
+
+.services-title
+Denture Solutions
+
+.services-title
+Teeth Cleaning
+
+Contact:
+.contact-heading
+Revolutionize Your Smile State of the Art Dental Care
+
+.contact-para
+The foundation of our approach lies in utilizing state of-the-art dental technologies, from digital imaging to advanced treatment modalities.
+
+.contact-buttons
+Book Appointment - .contact-button
++ 887 1584-87526 - .contact-button
+
+.contact-title
+Create Your Smile
+
+Experts:
+.experts-heading
+Our Expert Dental Specialists
+
+.experts-info
+.expert-name
+.expert-title
+Dr. David Kim
+Periodantics Specialist
+
+.expert-name
+.expert-title
+Dr. Sarah Lee
+Cosmetic Dentisty
+
+.expert-name
+.expert-title
+Dr. John Smith
+Periodantics Specialist
+
+Footer:
+.footer-para
+The foundation of our approach lies in utilizing state-of-the-art dental technologies, from digital imaging to advanced treatment modalities. This not only enhances the precision of diagnostics
+
+.footer-copyright
+Copyright © 2024 Luxe Dental | Design By Sahil Dobariya
+
+.footer-contact
++ 887 1584-87526
+
+.footer-email
+E. Luxe Dental@gmail.com
+
+.footer-links
+Follow Us
+FaceBook
+Twitter
+Pintrest
+Behance
+

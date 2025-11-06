@@ -56,11 +56,11 @@ main {
 }
 
 /* Home */
-.home-page, .offer-page, .services-page, .contact-page {
+.home-page, .offer-page, .services-page, .contact-page, .expert-page, .footer-page {
     padding: 0 10%;
 }
 
-.home-page .home, .offer, .services, .contact {
+.home-page .home, .offer, .services, .contact, .expert, .footer {
     padding: 3rem 0;
 }
 
@@ -74,7 +74,8 @@ main {
 
 .home-page nav .nav-logo {
     text-transform: capitalize;
-    font-size: 2.2rem;
+    font-family: balginLight;
+    font-size: 1.8rem;
 }
 
 .home-page nav .home-link {
@@ -190,7 +191,7 @@ main {
 }
 
 /* Offer */
-.offer-page, .services-page {
+.offer-page, .services-page, .expert-page {
     background: #fff;
 }
 
@@ -466,7 +467,7 @@ main {
 }
 
 .contact-page .contact .contact-content .contact-buttons .button {
-    font-size: 2.25rem;
+    font-size: 1.5rem;
     color: var(--white);
     text-decoration: none;
     text-transform: capitalize;
@@ -477,13 +478,151 @@ main {
 }
 
 .contact-page .contact .contact-content .contact-title h2 {
-    font-size: 8.5rem;
+    font-size: 7.5rem;
     font-family: balginRegular;
     text-align: center;
     -webkit-text-stroke: 1px var(--white);
     color: transparent;
     letter-spacing: 2px;
     font-weight: 300;
+}
+
+.contact-page .contact .contact-content .contact-title h2 span {
+    font-style: italic;
+}
+
+/* Expert */
+.expert-page .expert .expert-heading .heading {
+    font-size: 3.5rem;
+    text-align: center;
+    line-height: 4.5rem;
+    font-weight: 400;
+}
+
+.expert-page .expert .expert-infos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    padding: 2rem 0;
+}
+
+.expert-page .expert .expert-infos .expert-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.expert-page .expert .expert-infos .expert-info img {
+    background: #c7d5cac0;
+    border-radius: 60px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.expert-page .expert .expert-infos .expert-info .expert-name {
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+.expert-page .expert .expert-infos .expert-info .expert-title {
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-family: balginLight;
+    text-align: center;
+}
+
+.expert-page .expert .cosmetic-info {
+    position: relative;
+    top: 0;
+}
+
+.expert-page .expert .cosmetic-info .expert-cosmetic-img {
+    width: 35%;
+    position: absolute;
+    top: -2.5rem;
+    right: -2.5rem;
+}
+
+.expert-page .expert .cosmetic-info .expert-cosmetic-img .free {
+    width: 100%;
+    background-position: center;
+    background: none;
+}
+
+/* Footer */
+.footer-page {
+    background: var(--black);
+    color: var(--white);
+    font-family: balginLight;
+}
+
+.footer-page .footer .footer-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+}
+
+.footer-page .footer .footer-heading .heading {
+    font-size: 3rem;
+    text-transform: capitalize;
+}
+
+.footer-page .footer .footer-heading .luxe-dental {
+    width: 18%;
+}
+
+.footer-page .footer .footer-heading .luxe-dental .luxe {
+    width: 100%;
+}
+
+.footer-page .footer .footer-info {
+    padding: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    border-bottom: 1px solid var(--white);
+}
+
+.footer-page .footer .footer-info .footer-para p {
+    font-size: 1.25rem;
+    line-height: 2rem;
+    letter-spacing: 1px;
+}
+
+.footer-page .footer .footer-info .footer-links .links {
+    list-style-type: none;
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.footer-page .footer .footer-info .footer-links .links li:nth-child(1) {
+    font-size: 1.5rem;
+}
+
+.footer-page .footer .footer-info .footer-links .links li {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-page .footer .footer-copyright {
+    padding: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.footer-page .footer .footer-copyright p,
+.footer-page .footer .footer-copyright h6 {
+    font-size: 1.25rem;
 }
 
 /* Breakpoint Tablet */
@@ -575,7 +714,7 @@ main {
     }
 
     /* Contact */
-    .contact-page .contact .contact-heading {
+    .contact-page .contact .contact-heading .heading {
         font-size: 5rem;
         line-height: 8rem;
     }
@@ -593,8 +732,8 @@ main {
     }
 
     .contact-page .contact .contact-heading .contact-para {
-        font-size: 3.5rem;
-        line-height: 5rem;
+        font-size: 2.25rem;
+        line-height: 4.5rem;
     }
 
     .contact-page .contact .contact-content .contact-buttons {
@@ -608,7 +747,61 @@ main {
     }
 
     .contact-page .contact .contact-content .contact-title h2 {
-        font-size: 13rem;
+        font-size: 10rem;
+    }
+
+    /* Expert */
+    .expert-page .expert .expert-heading .heading {
+        font-size: 6.5rem;
+        line-height: 7.5rem;
+    }
+
+    .expert-page .expert .expert-infos {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 3rem 0;
+    }
+
+    .expert-page .expert .expert-infos .expert-info .expert-name {
+        font-size: 3rem;
+    }
+
+    .expert-page .expert .expert-infos .expert-info .expert-title {
+        font-size: 2rem;
+    }
+
+    .expert-page .expert .cosmetic-info .expert-cosmetic-img {
+        width: 40%;
+    }
+
+    /* Footer */
+    .footer-page .footer .footer-heading .heading {
+        font-size: 6rem;
+    }
+
+    .footer-page .footer .footer-info {
+        gap: 2.5rem;
+    }
+
+    .footer-page .footer .footer-info .footer-para p {
+        font-size: 2rem;
+        line-height: 3rem;
+    }
+
+    .footer-page .footer .footer-info .footer-links .links {
+        font-size: 2rem;
+    }
+
+    .footer-page .footer .footer-info .footer-links .links li:nth-child(1) {
+        font-size: 2.5rem;
+    }
+
+    .footer-page .footer .footer-copyright p, .footer-page .footer .footer-copyright h6 {
+        font-size: 1.65rem;
+    }
+
+    .footer-page .footer .footer-copyright {
+        gap: 1.5rem;
     }
 }
 
@@ -771,7 +964,7 @@ main {
     }
 
     /* Contact */
-    .contact-page .contact .contact-heading {
+    .contact-page .contact .contact-heading .heading {
         font-size: 4rem;
         line-height: 7rem;
     }
@@ -789,7 +982,7 @@ main {
     }
 
     .contact-page .contact .contact-heading .contact-para {
-        font-size: 3rem;
+        font-size: 2.5rem;
         line-height: 4rem;
     }
 
@@ -805,5 +998,72 @@ main {
 
     .contact-page .contact .contact-content .contact-title h2 {
         font-size: 10rem;
+    }
+
+    /* Expert */
+    .expert-page .expert .expert-heading .heading {
+        font-size: 8.5rem;
+        text-align: center;
+        line-height: 9rem;
+    }
+
+    .expert-page .expert .expert-infos {
+        flex-direction: row;
+        flex-wrap: wrap;
+        padding: 4rem 0;
+    }
+
+    .expert-page .expert .expert-infos .expert-info {
+        width: 31%;
+    }
+
+    .expert-page .expert .expert-infos .expert-info .expert-name {
+        font-size: 3rem;
+    }
+
+    .expert-page .expert .expert-infos .expert-info .expert-title {
+        font-size: 1.5rem;
+    }
+
+    .expert-page .expert .cosmetic-info .expert-cosmetic-img {
+        width: 45%;
+        position: absolute;
+        top: -2.5rem;
+        right: -8.5rem;
+    }
+
+    /* Footer */
+    .footer-page .footer .footer-heading .heading {
+        font-size: 8rem;
+    }
+
+    .footer-page .footer .footer-info {
+        gap: 2.5rem;
+        flex-direction: row;
+        padding: 4rem 0;
+    }
+
+    .footer-page .footer .footer-info .footer-para p {
+        font-size: 2rem;
+        line-height: 3rem;
+    }
+
+    .footer-page .footer .footer-info .footer-links .links {
+        font-size: 2rem;
+        gap: 3.5rem;
+    }
+
+    .footer-page .footer .footer-info .footer-links .links li:nth-child(1) {
+        font-size: 2.5rem;
+    }
+
+    .footer-page .footer .footer-copyright p, .footer-page .footer .footer-copyright h6 {
+        font-size: 1.4rem;
+    }
+
+    .footer-page .footer .footer-copyright {
+        gap: 1.5rem;
+        flex-direction: row;
+        justify-content: space-between;
     }
 }
